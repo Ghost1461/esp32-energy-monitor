@@ -1,0 +1,9 @@
+secrets.h
+*.bin
+*.elf
+*.hex
+*.map
+*.partitions.bin
+build/
+.pio/
+.vscode/
